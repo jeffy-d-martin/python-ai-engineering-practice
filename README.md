@@ -97,13 +97,6 @@ My goal is to build a strong foundation in Python and use it to develop real-wor
 - **Visualization:** Matplotlib
 - **Version Control:** Git and GitHub
 
-## 🚀 Mini Projects
-
-| Project | Description | Status |
-|---|---|---|
-| CLI Expense Analyzer | Manage expenses and generate category-wise summaries using Python. | Planned |
-| Data Analysis Projects | Analyze datasets using NumPy and Pandas. | Planned |
-| Machine Learning Projects | Apply machine learning concepts to practical problems. | Upcoming |
 
 ## 📈 Learning Approach
 
